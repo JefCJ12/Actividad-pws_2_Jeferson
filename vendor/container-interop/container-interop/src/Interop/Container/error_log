@@ -1,0 +1,2 @@
+[24-Jun-2026 16:50:07 America/Lima] PHP Fatal error:  Interface 'Psr\Container\ContainerInterface' not found in /home/epgunpr689/public_html/sepg/apimc/vendor/container-interop/container-interop/src/Interop/Container/ContainerInterface.php on line 13
+[24-Jun-2026 16:50:18 America/Lima] PHP Fatal error:  Interface 'Psr\Container\ContainerInterface' not found in /home/epgunpr689/public_html/sepg/apimc/vendor/container-interop/container-interop/src/Interop/Container/ContainerInterface.php on line 13
